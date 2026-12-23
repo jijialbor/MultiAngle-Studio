@@ -1,0 +1,307 @@
+{
+  "site": {
+    "name": "MultiAngle Studio",
+    "developer": "JPHON",
+    "tagline": "Live Production & Instant Replay Software",
+    "motto": "EVERY ANGLE. EVERY MOMENT. ON AIR.",
+    "meta_description": "MultiAngle Studio by JPHON is multi-camera live production software for churches and sports: PTZ AI tracking, switcher control, instant replay with highlights, recording and NDI outputs.",
+    "jphon_url": "https://jijialbor.github.io/jphon/",
+    "contact_email": "",
+    "facebook_url": ""
+  },
+  "images": {
+    "logo": "assets/img/logo.png",
+    "hero": ""
+  },
+  "home": {
+    "eyebrow": "Live production for churches & sports",
+    "hero_title": "EVERY ANGLE. ON AIR.",
+    "hero_subtitle": "Run your cameras, your switcher and your instant replay from one Windows PC.",
+    "hero_description": "MultiAngle Studio brings multi-camera switching, PTZ control with AI auto-tracking, recording and broadcast-style instant replay together in one program, built for church media teams and sports productions.",
+    "cta_download": "DOWNLOAD",
+    "cta_pricing": "SEE PRICING",
+    "hero_note": "For Windows 10 and Windows 11 (64-bit). Free 30-day trial.",
+    "about_title": "ONE PROGRAM FOR THE WHOLE PRODUCTION.",
+    "about_text": "A live production usually means several programs running side by side: one for the cameras, one for the switcher, one for recording and another for replays.\n\nMultiAngle Studio puts them in one place. The operator sees every camera, moves the PTZs, cuts to PROGRAM, records every angle and plays back the moment that matters, without leaving the app.",
+    "highlights": [
+      {
+        "title": "EVERY CAMERA IN ONE VIEW",
+        "text": "Capture cards, NDI cameras, PTZs and even phones, side by side with PREVIEW and PROGRAM."
+      },
+      {
+        "title": "MADE FOR VOLUNTEERS",
+        "text": "Big, clear controls and plain wording, so a new operator can run a service or a game with confidence."
+      },
+      {
+        "title": "SAFE ON AIR",
+        "text": "Nothing moves or switches by itself at start-up, and one key stops every camera at once."
+      }
+    ],
+    "audiences_title": "BUILT FOR THE SANCTUARY AND THE STADIUM.",
+    "features_title": "EVERYTHING YOUR CREW NEEDS TO GO LIVE.",
+    "features_cta": "Watch the tutorials",
+    "mission_title": "WHY WE BUILT MULTIANGLE STUDIO"
+  },
+  "audiences": [
+    {
+      "icon": "users",
+      "title": "Churches & ministries",
+      "text": "Give your livestream a professional, multi-camera look with a small volunteer team.",
+      "points": "AI tracking keeps the preacher framed on a PTZ camera, with no operator needed\nSwitch cameras and record the whole service, plus every camera on its own\nSend PROGRAM to your stream, projector or video call over NDI, HDMI or webcam\nReplay a baptism, a testimony or a special moment while still live"
+    },
+    {
+      "icon": "trophy",
+      "title": "Sports & events",
+      "text": "Broadcast-style instant replay for basketball, volleyball, football and school or league games.",
+      "points": "Instant replay from every camera, with slow motion and IN / OUT points\nHOME and GUEST highlight lists that play on air with one click and a stinger\nHelpers on the same network can tag fouls, scores and saves from their own laptop\nWorks with Blackmagic ATEM switchers and the DaVinci Resolve Replay Editor panel"
+    }
+  ],
+  "features": [
+    {
+      "published": true,
+      "icon": "multiview",
+      "title": "Multi-camera live switching",
+      "text": "See every camera at once with PREVIEW and PROGRAM, then cut or use a transition. Use capture cards, webcams, NDI sources and phone cameras.",
+      "image": ""
+    },
+    {
+      "published": true,
+      "icon": "ptz",
+      "title": "PTZ camera control",
+      "text": "Pan, tilt, zoom and focus VISCA over IP PTZ cameras with an on-screen joystick, and recall saved presets instantly.",
+      "image": ""
+    },
+    {
+      "published": true,
+      "icon": "tracking",
+      "title": "AI auto-tracking",
+      "text": "The PTZ follows the speaker or player by itself, with FIXED, CLOSE, WIDE and FULL framing, and smooth, natural movement.",
+      "image": ""
+    },
+    {
+      "published": true,
+      "icon": "switcher",
+      "title": "Blackmagic ATEM integration",
+      "text": "Control the ATEM's PREVIEW and PROGRAM from the app, use its PROGRAM OUT as a source, and bring every ISO recording into replay.",
+      "image": ""
+    },
+    {
+      "published": true,
+      "icon": "replay",
+      "title": "Instant replay",
+      "text": "A dedicated replay window, on its own screen if you like. Scrub every camera in sync, set IN and OUT, change the speed for slow motion and put the replay on air.",
+      "image": ""
+    },
+    {
+      "published": true,
+      "icon": "star",
+      "title": "HOME / GUEST highlights",
+      "text": "Mark favorite plays for each team, then play a full highlight package on air with one click, opened and closed by your own stinger.",
+      "image": ""
+    },
+    {
+      "published": true,
+      "icon": "users",
+      "title": "Replay helpers on the network",
+      "text": "Helpers open a web page on any laptop or tablet on the same network, watch the cameras, review the recording and tag highlights for the operator.",
+      "image": ""
+    },
+    {
+      "published": true,
+      "icon": "panel",
+      "title": "Replay Editor panel support",
+      "text": "Use the DaVinci Resolve Replay Editor USB panel: its jog wheel, buttons and T-bar control replay directly.",
+      "image": ""
+    },
+    {
+      "published": true,
+      "icon": "record",
+      "title": "Program & ISO recording",
+      "text": "Record PROGRAM with sound, and every camera to its own file at the same time, ready for editing after the event.",
+      "image": ""
+    },
+    {
+      "published": true,
+      "icon": "broadcast",
+      "title": "NDI, HDMI, Spout and webcam outputs",
+      "text": "Send the clean PROGRAM picture to a screen or projector, to OBS or vMix over NDI or Spout, or into Zoom and Teams as a webcam.",
+      "image": ""
+    },
+    {
+      "published": true,
+      "icon": "phone",
+      "title": "Phones as cameras",
+      "text": "Scan a QR code and a phone on the same Wi-Fi becomes a wireless camera with sound, for an extra angle anywhere.",
+      "image": ""
+    },
+    {
+      "published": true,
+      "icon": "lyrics",
+      "title": "Audio mixing",
+      "text": "Level meters and faders for each input, with gain, background noise removal, a compressor and sound-to-picture sync.",
+      "image": ""
+    }
+  ],
+  "mission": {
+    "mission": "To give churches, schools and sports organizers a reliable, affordable way to produce multi-camera live events, with tools that are simple enough for volunteers and strong enough for broadcast.",
+    "vision": "Every service, game and event captured from every angle, and every important moment shared, replayed and remembered.",
+    "values": [
+      {
+        "title": "Reliability",
+        "text": "Live has no second take. Stability comes before new features."
+      },
+      {
+        "title": "Simplicity",
+        "text": "Clear controls and plain wording that volunteers can learn quickly."
+      },
+      {
+        "title": "Value",
+        "text": "Professional results without professional-broadcast prices."
+      },
+      {
+        "title": "Partnership",
+        "text": "Built together with the media teams who use it every week."
+      }
+    ]
+  },
+  "support": {
+    "title": "READY TO GO LIVE?",
+    "text": "MultiAngle Studio is licensed software. Start with a free 30-day trial, then choose the licence that fits your church, school or league. We will help you set it up for your cameras and switcher.",
+    "cta": "VIEW LICENCE OPTIONS",
+    "note": "Not sure which licence you need? Contact us and tell us about your setup."
+  },
+  "tutorials": {
+    "title": "LEARN MULTIANGLE STUDIO.",
+    "intro": "Video guides for operators and volunteers, from first setup to running instant replay during a live game.",
+    "categories": [
+      {
+        "name": "Getting Started"
+      },
+      {
+        "name": "Installation Guide"
+      },
+      {
+        "name": "Adding Cameras"
+      },
+      {
+        "name": "PTZ Control and AI Tracking"
+      },
+      {
+        "name": "Switcher (ATEM) Setup"
+      },
+      {
+        "name": "Instant Replay"
+      },
+      {
+        "name": "Highlights and Stingers"
+      },
+      {
+        "name": "Replay Helpers"
+      },
+      {
+        "name": "Recording and Outputs"
+      },
+      {
+        "name": "Troubleshooting"
+      }
+    ],
+    "items": []
+  },
+  "download": {
+    "title": "GET MULTIANGLE STUDIO.",
+    "description": "Download the latest version of MultiAngle Studio for Windows. A licence is required to use it in production.",
+    "notice": "MultiAngle Studio is licensed software. Contact us for a free 30-day trial code and the installer.",
+    "platform_note": "For Windows 10 or Windows 11, 64-bit.",
+    "macos_note": "",
+    "macos_steps": "",
+    "request_cta": "REQUEST A 30-DAY TRIAL",
+    "request_note": "Send us your email address. We will send you the installer, and once it is installed, an activation code for your PC.",
+    "requirements": "Windows 10 or Windows 11, 64-bit\n6-core or better Intel Core i5 / Ryzen 5 processor (8 cores or more recommended for 6 cameras with replay)\n16 GB RAM (32 GB or more recommended for replay)\nNVIDIA GeForce graphics card (RTX recommended) for smooth decoding of many cameras\nFast SSD with plenty of free space for recordings (NVMe recommended)\nGigabit wired network for PTZ cameras, NDI and replay helpers\nCapture card(s), NDI cameras or webcams for your video inputs",
+    "install_steps": "Run the installer you received.\nFollow the steps in the installer.\nOpen MultiAngle Studio. It shows your PC ID.\nEmail us your email address and PC ID. We reply with your activation code.\nEnter your email and the code, then press ACTIVATE.",
+    "releases": [
+      {
+        "version": "1.2.3",
+        "date": "2026-12-23",
+        "size": "147 MB",
+        "url": "",
+        "notes": "Instant Replay now opens in its own window, which can sit on a second screen and stays open when the main window is closed.\nReplay helpers: other computers on the same network can watch the cameras, review the recording and tag highlights for the operator.\nHelpers can review in HD, including the PROGRAM OUT recording.\nThe stinger settings moved to INSTANT REPLAY > SETTINGS > STINGER, giving the replay events list more room.\nA cleaner, calmer look for buttons and tabs."
+      }
+    ]
+  },
+  "about": {
+    "title": "THE STORY BEHIND MULTIANGLE STUDIO.",
+    "intro": "MultiAngle Studio was built by a church media volunteer and developer who wanted broadcast-style tools that small teams could afford and actually run.",
+    "story": "MultiAngle Studio started as a tool for controlling PTZ cameras during church services. It grew into a full live production program, with switching, recording, AI tracking and an instant replay system that works for sports as well as services.\n\nEvery feature was tested on real productions, with real volunteers, on ordinary computers.",
+    "why": "Professional replay systems and broadcast software can cost more than many churches, schools and local leagues spend on their whole media setup. Volunteer crews also need tools that are clear and forgiving under pressure.",
+    "problems": "Expensive replay servers and broadcast software that small productions cannot afford.\nToo many separate programs to run during one live event.\nPTZ cameras that need a full-time operator just to follow the speaker.\nVolunteers who need simple, clear controls they can learn quickly.",
+    "philosophy": "Reliability first. A live event has no second take, so every change is tested before release, and the app never moves a camera or switches PROGRAM on its own.",
+    "future": "More switcher and PTZ brands, more tutorials, and more replay and highlight tools, shaped by feedback from the churches and sports teams who use MultiAngle Studio.",
+    "developer_text": "MultiAngle Studio is part of the JPHON Production Suite, together with FLOW Presenter. It is developed independently and keeps improving through feedback from the people who use it.\n\nIf you find a bug, have a suggestion or need a feature for your setup, please get in touch."
+  },
+  "pricing": {
+    "title": "LICENCES FOR EVERY PRODUCTION.",
+    "subtitle": "Start with a free 30-day trial, then pick the licence that fits your church, school or league. Every licence includes the full software.",
+    "note": "",
+    "no_price_text": "Contact us for pricing",
+    "plans": [
+      {
+        "published": true,
+        "featured": false,
+        "for": "Churches & ministries",
+        "name": "Church Licence",
+        "price": "",
+        "period": "",
+        "text": "For weekly services and church events.",
+        "includes": "Use on one production computer\nMulti-camera switching, PTZ control and AI tracking\nProgram and ISO recording, NDI, HDMI and webcam outputs\nInstant replay for special moments\nUpdates during the licence period",
+        "cta": "GET A QUOTE"
+      },
+      {
+        "published": true,
+        "featured": true,
+        "for": "Sports & events",
+        "name": "Sports Licence",
+        "price": "",
+        "period": "",
+        "text": "For games, tournaments and live events with instant replay.",
+        "includes": "Everything in the Church Licence\nHOME / GUEST highlights with stingers\nReplay helpers on the local network\nDaVinci Resolve Replay Editor panel support\nUpdates during the licence period",
+        "cta": "GET A QUOTE"
+      },
+      {
+        "published": true,
+        "featured": false,
+        "for": "Custom setups",
+        "name": "Setup & Training",
+        "price": "",
+        "period": "",
+        "text": "Help with planning, installing and training your crew.",
+        "includes": "Hardware and PC recommendations\nRemote or on-site setup with your cameras and switcher\nTraining for operators and replay helpers",
+        "cta": "ASK US"
+      }
+    ],
+    "every_licence": "A free 30-day trial before you pay\nThe full MultiAngle Studio software for Windows\nBug fixes and updates during the licence period\nHelp getting started with your cameras and switcher",
+    "faq": [
+      {
+        "q": "Can I try it before I buy?",
+        "a": "Yes. Every new customer starts with a free 30-day trial. Contact us, and we will send you a trial activation code by email."
+      },
+      {
+        "q": "How does activation work?",
+        "a": "Install MultiAngle Studio and open it. It shows your PC ID. Send us your email address and that PC ID, and we will email you an activation code like XXXXX-XXXXX-XXXXX-XXXXX-XXXXX. Enter your email and the code in the app. No internet connection is needed to activate.\n\nEach code works for one computer. When your trial or licence period ends, contact us and we will send a new code once payment is confirmed."
+      },
+      {
+        "q": "What hardware do I need?",
+        "a": "A Windows 10 or 11 PC with a good NVIDIA graphics card, plus your cameras: capture cards, NDI or PTZ cameras, webcams or phones. See the system requirements on the Download page."
+      },
+      {
+        "q": "Does it work with my switcher?",
+        "a": "MultiAngle Studio works with Blackmagic ATEM switchers. It can also run without a switcher, using its own PROGRAM output."
+      },
+      {
+        "q": "Can volunteers help with replay?",
+        "a": "Yes. Replay helpers open a web page on any computer or tablet on the same network, then watch the cameras and tag highlights for the operator. No installation is needed on their side."
+      }
+    ],
+    "contact_title": "LET'S TALK ABOUT YOUR SETUP.",
+    "contact_text": "Tell us how many cameras you use, whether you have a switcher, and what kind of events you produce. We will recommend the right licence and help you get started."
+  }
+}
