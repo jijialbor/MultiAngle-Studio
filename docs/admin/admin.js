@@ -45,6 +45,7 @@
           F('site.meta_description', 'Search engine description', 'textarea'),
           F('site.jphon_url', 'Official JPHON page link', 'url'),
           F('site.contact_email', 'Contact email for licence enquiries (shown publicly)', 'email', { hint: 'Used by the GET A QUOTE and EMAIL US buttons. Leave empty to hide.' }),
+          F('site.phone', 'Phone number for calls / texts (optional, shown publicly)', 'text', { hint: 'e.g. +63 994 667 4407. Leave empty to hide.' }),
           F('site.facebook_url', 'Facebook page link (optional)', 'url'),
         ] },
         { title: 'Images', fields: [
@@ -303,7 +304,7 @@
       [filled(c.download.requirements), 'System requirements filled in', 'Download → add system requirements.'],
       [pubTuts > 0, `Tutorials published (${pubTuts})`, 'Tutorials → add YouTube links.'],
       [priced > 0, `Plans with a price (${priced})`, 'Pricing → enter prices, or keep "Contact us for pricing".'],
-      [filled(c.site.contact_email) || filled(c.site.facebook_url), 'Licence contact set', 'General & images → add a contact email or Facebook page so customers can reach you.'],
+      [filled(c.site.contact_email) || filled(c.site.phone) || filled(c.site.facebook_url), 'Licence contact set', 'General & images → add a contact email or Facebook page so customers can reach you.'],
     ];
     const live = `https://${state.conn.owner.toLowerCase()}.github.io/${state.conn.repo}/`;
     return `<div class="group"><h2>Welcome</h2>

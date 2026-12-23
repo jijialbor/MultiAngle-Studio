@@ -84,7 +84,7 @@ Double-click **`RUN_PREVIEW.bat`** (needs Python or Node.js). It opens:
 
 ## Things to finish
 
-- [ ] **Contact:** add a contact email and/or Facebook page in Admin → General. Until then the GET A QUOTE buttons only jump to the contact section, which says "Contact details will be posted here soon".
+- [x] **Contact:** email and phone are set (Admin → General & images to change them).
 - [ ] **Prices:** plans show "Contact us for pricing" until you enter prices in Admin → Pricing.
 - [ ] **Hero screenshot:** upload a real screenshot of MultiAngle Studio (Admin → General & images). Until then an illustrated multiview window is shown.
 - [ ] **Tutorials:** no videos yet, so the page lists the planned topics. Add YouTube links in Admin → Tutorials.

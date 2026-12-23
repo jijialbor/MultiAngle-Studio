@@ -13,6 +13,7 @@
     const a = cls ? ` class="${esc(cls)}"` : '';
     return t.split(/\r?\n\s*\r?\n/).map((b) => `<p${a}>${esc(b.trim()).replace(/\r?\n/g, '<br>')}</p>`).join('');
   };
+  const tel = (n) => String(n ?? '').replace(/[^\d+]/g, '');
   const safeUrl = (u) => (/^https?:\/\//i.test(String(u ?? '').trim()) ? String(u).trim() : '');
   // Uploaded/local images: only allow relative paths inside assets/.
   const asset = (p) => (/^assets\/[\w\-./]+$/.test(String(p ?? '')) && !String(p).includes('..') ? String(p) : '');
@@ -59,6 +60,7 @@
     switcher: '<rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h2M10 10h2M14 10h2M6 14h2M10 14h2M14 14h2"/><path d="M19 9v6"/>',
     record: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4" fill="currentColor"/>',
     broadcast: '<circle cx="12" cy="12" r="2"/><path d="M16.2 7.8a6 6 0 0 1 0 8.4M7.8 16.2a6 6 0 0 1 0-8.4M19 5a10 10 0 0 1 0 14M5 19A10 10 0 0 1 5 5"/>',
+    call: '<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>',
     phone: '<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/>',
     users: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14a5 5 0 0 1 5.5 5"/>',
     trophy: '<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 6h3a3 3 0 0 1-3 4M7 6H4a3 3 0 0 0 3 4"/>',
@@ -388,7 +390,7 @@
           ${planCta(x)}
         </article>`).join('');
       const faq = (p.faq || []).filter((q) => filled(q.q) && filled(q.a));
-      const hasContact = filled(s.contact_email) || fb;
+      const hasContact = filled(s.contact_email) || filled(s.phone) || fb;
       return `${pageHero('Pricing', p.title, p.subtitle, true)}
       <section class="section pt-0"><div class="container">
         ${filled(p.note) ? `<div class="notice reveal">${icon('info')}<p>${esc(p.note)}</p></div>` : ''}
@@ -411,8 +413,10 @@
           <div class="prose">${paras(p.contact_text)}</div>
           ${hasContact ? `<div class="btn-row">
             ${filled(s.contact_email) ? `<a class="btn btn-primary" href="${mail(s.name + ' licence enquiry')}">${icon('mail', 'icon icon-sm')}EMAIL US</a>` : ''}
+            ${filled(s.phone) ? `<a class="btn btn-ghost" href="tel:${esc(tel(s.phone))}">${icon('call', 'icon icon-sm')}CALL / TEXT ${esc(s.phone)}</a>` : ''}
             ${fb ? `<a class="btn btn-ghost" href="${esc(fb)}" target="_blank" rel="noopener">Message on Facebook</a>` : ''}
-          </div>` : `<p class="muted small">Contact details will be posted here soon.</p>`}
+          </div>
+          ${filled(s.contact_email) ? `<p class="muted small mt">${esc(s.contact_email)}${filled(s.phone) ? ' · ' + esc(s.phone) : ''}</p>` : ''}` : `<p class="muted small">Contact details will be posted here soon.</p>`}
         </div>
       </div></section>`;
     },
@@ -437,7 +441,8 @@
         <div><h3 class="footer-h">Connect</h3><ul class="footer-links">
           ${jphon ? `<li><a href="${esc(jphon)}" target="_blank" rel="noopener">Official ${esc(s.developer)} page</a></li>` : ''}
           ${fb ? `<li><a href="${esc(fb)}" target="_blank" rel="noopener">Facebook</a></li>` : ''}
-          ${filled(s.contact_email) ? `<li><a href="mailto:${esc(s.contact_email)}">Email us</a></li>` : ''}
+          ${filled(s.contact_email) ? `<li><a href="mailto:${esc(s.contact_email)}">${esc(s.contact_email)}</a></li>` : ''}
+          ${filled(s.phone) ? `<li><a href="tel:${esc(tel(s.phone))}">${esc(s.phone)}</a></li>` : ''}
           <li><a href="pricing.html#contact">Licence enquiries</a></li>
         </ul></div>
       </div>
