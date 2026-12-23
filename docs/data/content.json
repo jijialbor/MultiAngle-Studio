@@ -52,7 +52,7 @@
     {
       "icon": "trophy",
       "title": "Sports & events",
-      "text": "Broadcast-style instant replay for basketball, volleyball, football and school or league games.",
+      "text": "Broadcast-style instant replay (PRO licence) for basketball, volleyball, football and school or league games.",
       "points": "Instant replay from every camera, with slow motion and IN / OUT points\nHOME and GUEST highlight lists that play on air with one click and a stinger\nHelpers on the same network can tag fouls, scores and saves from their own laptop\nWorks with Blackmagic ATEM switchers and the DaVinci Resolve Replay Editor panel"
     }
   ],
@@ -88,28 +88,28 @@
     {
       "published": true,
       "icon": "replay",
-      "title": "Instant replay",
+      "title": "Instant replay (PRO)",
       "text": "A dedicated replay window, on its own screen if you like. Scrub every camera in sync, set IN and OUT, change the speed for slow motion and put the replay on air.",
       "image": ""
     },
     {
       "published": true,
       "icon": "star",
-      "title": "HOME / GUEST highlights",
+      "title": "HOME / GUEST highlights (PRO)",
       "text": "Mark favorite plays for each team, then play a full highlight package on air with one click, opened and closed by your own stinger.",
       "image": ""
     },
     {
       "published": true,
       "icon": "users",
-      "title": "Replay helpers on the network",
+      "title": "Replay helpers on the network (PRO)",
       "text": "Helpers open a web page on any laptop or tablet on the same network, watch the cameras, review the recording and tag highlights for the operator.",
       "image": ""
     },
     {
       "published": true,
       "icon": "panel",
-      "title": "Replay Editor panel support",
+      "title": "Replay Editor panel support (PRO)",
       "text": "Use the DaVinci Resolve Replay Editor USB panel: its jog wheel, buttons and T-bar control replay directly.",
       "image": ""
     },
@@ -166,7 +166,7 @@
   },
   "support": {
     "title": "READY TO GO LIVE?",
-    "text": "MultiAngle Studio is licensed software. Start with a free 30-day trial, then choose the licence that fits your church, school or league. We will help you set it up for your cameras and switcher.",
+    "text": "MultiAngle Studio is licensed software. Start with a free 30-day trial, then choose BASIC for live production or PRO with Instant Replay. We will help you set it up for your cameras and switcher.",
     "cta": "VIEW LICENCE OPTIONS",
     "note": "Not sure which licence you need? Contact us and tell us about your setup."
   },
@@ -239,31 +239,31 @@
     "developer_text": "MultiAngle Studio is part of the JPHON Production Suite, together with FLOW Presenter. It is developed independently and keeps improving through feedback from the people who use it.\n\nIf you find a bug, have a suggestion or need a feature for your setup, please get in touch."
   },
   "pricing": {
-    "title": "LICENCES FOR EVERY PRODUCTION.",
-    "subtitle": "Start with a free 30-day trial, then pick the licence that fits your church, school or league. Every licence includes the full software.",
+    "title": "BASIC OR PRO. YOUR CHOICE.",
+    "subtitle": "Start with a free 30-day trial with every feature, then choose BASIC for live production or PRO to add Instant Replay.",
     "note": "",
     "no_price_text": "Contact us for pricing",
     "plans": [
       {
         "published": true,
         "featured": false,
-        "for": "Churches & ministries",
-        "name": "Church Licence",
+        "for": "Live production",
+        "name": "BASIC",
         "price": "",
         "period": "",
-        "text": "For weekly services and church events.",
-        "includes": "Use on one production computer\nMulti-camera switching, PTZ control and AI tracking\nProgram and ISO recording, NDI, HDMI and webcam outputs\nInstant replay for special moments\nUpdates during the licence period",
+        "text": "Everything you need to switch, track and record a live service or event.",
+        "includes": "Multi-camera live switching with PREVIEW and PROGRAM\nPTZ camera control and AI auto-tracking\nBlackmagic ATEM switcher control\nProgram and ISO recording\nNDI, HDMI, Spout and webcam outputs\nPhone cameras and audio mixing\nNo Instant Replay",
         "cta": "GET A QUOTE"
       },
       {
         "published": true,
         "featured": true,
-        "for": "Sports & events",
-        "name": "Sports Licence",
+        "for": "Live production + replay",
+        "name": "PRO",
         "price": "",
         "period": "",
-        "text": "For games, tournaments and live events with instant replay.",
-        "includes": "Everything in the Church Licence\nHOME / GUEST highlights with stingers\nReplay helpers on the local network\nDaVinci Resolve Replay Editor panel support\nUpdates during the licence period",
+        "text": "Everything in BASIC, plus broadcast-style Instant Replay for sports and special moments.",
+        "includes": "Everything in BASIC\nInstant Replay in its own window, with slow motion\nHOME / GUEST highlights with stingers\nReplay helpers on the local network\nDaVinci Resolve Replay Editor panel support",
         "cta": "GET A QUOTE"
       },
       {
@@ -278,11 +278,15 @@
         "cta": "ASK US"
       }
     ],
-    "every_licence": "A free 30-day trial before you pay\nThe full MultiAngle Studio software for Windows\nBug fixes and updates during the licence period\nHelp getting started with your cameras and switcher",
+    "every_licence": "A free 30-day trial with every feature, including Instant Replay\nBug fixes and updates during the licence period\nUpgrade from BASIC to PRO at any time with a new code\nHelp getting started with your cameras and switcher",
     "faq": [
       {
         "q": "Can I try it before I buy?",
-        "a": "Yes. Every new customer starts with a free 30-day trial. Contact us, and we will send you a trial activation code by email."
+        "a": "Yes. Every new customer starts with a free 30-day trial with every feature, including Instant Replay. Contact us and we will send you a trial activation code by email."
+      },
+      {
+        "q": "What is the difference between BASIC and PRO?",
+        "a": "BASIC has everything for live production: switching, PTZ control and AI tracking, recording and outputs. PRO adds Instant Replay: the replay window, slow motion, HOME / GUEST highlights, replay helpers and the Replay Editor panel.\n\nYou can upgrade from BASIC to PRO at any time. We send you a new code and you enter it in ABOUT > LICENCE."
       },
       {
         "q": "How does activation work?",
