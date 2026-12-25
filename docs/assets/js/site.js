@@ -379,7 +379,7 @@
         ? `<a class="btn ${x.featured ? 'btn-primary' : 'btn-ghost'}" href="${mail(s.name + ' licence: ' + x.name)}">${esc(x.cta || 'GET A QUOTE')}</a>`
         : `<a class="btn ${x.featured ? 'btn-primary' : 'btn-ghost'}" href="#contact">${esc(x.cta || 'GET A QUOTE')}</a>`);
       const cards = plans.map((x) => `
-        <article class="plan reveal${x.featured ? ' featured' : ''}">
+        <article class="plan reveal${x.featured ? ' featured' : ''}${filled(x.price) ? '' : ' quote'}">
           ${filled(x.badge) ? `<em class="badge">${esc(x.badge)}</em>` : x.featured ? '<em class="badge">Most popular</em>' : ''}
           <p class="plan-for">${esc(x.for)}</p>
           <h2 class="h3">${esc(x.name)}</h2>
