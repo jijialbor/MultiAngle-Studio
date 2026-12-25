@@ -374,10 +374,34 @@
       const p = c.pricing, s = c.site;
       const fb = safeUrl(s.facebook_url);
       const plans = (p.plans || []).filter((x) => x.published && filled(x.name));
-      const mail = (subject) => `mailto:${esc(s.contact_email)}?subject=${encodeURIComponent(subject)}`;
-      const planCta = (x) => (filled(s.contact_email)
-        ? `<a class="btn ${x.featured ? 'btn-primary' : 'btn-ghost'}" href="${mail(s.name + ' licence: ' + x.name)}">${esc(x.cta || 'GET A QUOTE')}</a>`
-        : `<a class="btn ${x.featured ? 'btn-primary' : 'btn-ghost'}" href="#contact">${esc(x.cta || 'GET A QUOTE')}</a>`);
+      // every email button opens a new email with the message already written (see openMail)
+      const mailLink = (cls, label, subject, body) =>
+        `<a class="${cls}" href="mailto:${esc(s.contact_email)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}"
+            data-mail-to="${esc(s.contact_email)}" data-mail-subject="${esc(subject)}" data-mail-body="${esc(body)}">${label}</a>`;
+      const who = 'Name:\nChurch / team / organization:\nPhone (optional):\n';
+      const planMail = (x) => {
+        if (!filled(x.price)) {
+          return [`${s.name} quote: ${x.name}`,
+            `Hello ${s.developer},\n\nI would like a quote for ${s.name} (${x.name}).\n\n`
+            + 'Monthly subscription or a few days for an event:\nDates / how long:\nFeatures needed (BASIC / PRO / PRO+):\n'
+            + `How many PCs:\n\n${who}\nThank you!`];
+        }
+        if (/soon/i.test(x.badge || '')) {
+          return [`${s.name} ${x.name} waitlist`,
+            `Hello ${s.developer},\n\nPlease add me to the ${x.name} waitlist and tell me when it is available.\n\n`
+            + `My licence now (none / trial / BASIC / PRO):\n\n${who}\nThank you!`];
+        }
+        return [`${s.name} licence: ${x.name}`,
+          `Hello ${s.developer},\n\nI would like to get ${s.name} ${x.name}`
+          + `${filled(x.price) ? ` (${x.price}${filled(x.period) ? ', ' + x.period : ''})` : ''}.\n\n${who}`
+          + 'Email address for the licence:\nPC ID (shown in the activation window, or ABOUT > LICENCE in the app):\n\nThank you!'];
+      };
+      const planCta = (x) => {
+        const cls = `btn ${x.featured ? 'btn-primary' : 'btn-ghost'}`;
+        if (!filled(s.contact_email)) return `<a class="${cls}" href="#contact">${esc(x.cta || 'GET A QUOTE')}</a>`;
+        const [subject, body] = planMail(x);
+        return mailLink(cls, esc(x.cta || 'GET A QUOTE'), subject, body);
+      };
       const cards = plans.map((x) => `
         <article class="plan reveal${x.featured ? ' featured' : ''}${filled(x.price) ? '' : ' quote'}">
           ${filled(x.badge) ? `<em class="badge">${esc(x.badge)}</em>` : x.featured ? '<em class="badge">Most popular</em>' : ''}
@@ -412,7 +436,8 @@
           <h2 class="h2">${esc(p.contact_title)}</h2>
           <div class="prose">${paras(p.contact_text)}</div>
           ${hasContact ? `<div class="btn-row">
-            ${filled(s.contact_email) ? `<a class="btn btn-primary" href="${mail(s.name + ' licence enquiry')}">${icon('mail', 'icon icon-sm')}EMAIL US</a>` : ''}
+            ${filled(s.contact_email) ? mailLink('btn btn-primary', `${icon('mail', 'icon icon-sm')}EMAIL US`, `${s.name} enquiry`,
+              `Hello ${s.developer},\n\nI have a question about ${s.name}:\n\n\n${who}\nThank you!`) : ''}
             ${filled(s.phone) ? `<a class="btn btn-ghost" href="tel:${esc(tel(s.phone))}">${icon('call', 'icon icon-sm')}CALL / TEXT ${esc(s.phone)}</a>` : ''}
             ${fb ? `<a class="btn btn-ghost" href="${esc(fb)}" target="_blank" rel="noopener">Message on Facebook</a>` : ''}
           </div>
@@ -480,6 +505,9 @@
 
   function wireInteractions() {
     document.addEventListener('click', (ev) => {
+      const mailBtn = ev.target.closest('a[data-mail-subject]');
+      if (mailBtn) { ev.preventDefault(); openMail(mailBtn); return; }
+      if (ev.target.closest('[data-mail-close]')) { closeMail(); return; }
       const chip = ev.target.closest('.chip[data-filter]');
       if (chip) {
         document.querySelectorAll('.chip').forEach((c) => c.classList.toggle('is-active', c === chip));
@@ -504,8 +532,71 @@
     document.addEventListener('keydown', (ev) => {
       const modal = document.getElementById('video-modal');
       if (ev.key === 'Escape' && modal && !modal.hidden) closeModal(modal);
+      if (ev.key === 'Escape') closeMail();
     });
   }
+  /* ---------- email: a new email with the message already written ---------- */
+  function openMail(link) {
+    const to = link.dataset.mailTo, subject = link.dataset.mailSubject, body = link.dataset.mailBody;
+    const q = (o) => Object.entries(o).map(([k, v]) => `${k}=${encodeURIComponent(v)}`).join('&');
+    const gmail = `https://mail.google.com/mail/?${q({ view: 'cm', fs: '1', to, su: subject, body })}`;
+    const outlook = `https://outlook.live.com/mail/0/deeplink/compose?${q({ to, subject, body })}`;
+    let box = document.getElementById('mail-modal');
+    if (!box) {
+      box = document.createElement('div');
+      box.className = 'modal';
+      box.id = 'mail-modal';
+      box.hidden = true;
+      box.innerHTML = `
+        <div class="modal-backdrop" data-mail-close></div>
+        <div class="modal-box mail-box" role="dialog" aria-modal="true" aria-labelledby="mail-title">
+          <button class="modal-close mail-x" type="button" data-mail-close aria-label="Close">${icon('close')}</button>
+          <p class="eyebrow">New email</p>
+          <h2 class="h3" id="mail-title">Send this email</h2>
+          <p class="muted small mail-meta"></p>
+          <textarea class="mail-body" rows="11" aria-label="Your message"></textarea>
+          <p class="muted small">Fill in the lines, then choose where to send it from:</p>
+          <div class="mail-actions">
+            <a class="btn btn-primary" data-mail-go="gmail" target="_blank" rel="noopener">${icon('mail', 'icon icon-sm')}GMAIL</a>
+            <a class="btn btn-ghost" data-mail-go="outlook" target="_blank" rel="noopener">OUTLOOK</a>
+            <a class="btn btn-ghost" data-mail-go="app">EMAIL APP</a>
+            <button class="btn btn-ghost" type="button" data-mail-copy>${icon('copy', 'icon icon-sm')}COPY</button>
+          </div>
+          <p class="muted small mail-copied" hidden></p>
+        </div>`;
+      document.body.appendChild(box);
+    }
+    const area = box.querySelector('.mail-body');
+    area.value = body;
+    box.querySelector('.mail-meta').textContent = `To: ${to}  ·  Subject: ${subject}`;
+    box.querySelector('.mail-copied').hidden = true;
+    const refresh = () => {  // what they typed in the box goes into the email
+      const text = area.value;
+      box.querySelector('[data-mail-go="gmail"]').href = gmail.replace(/body=[^&]*/, `body=${encodeURIComponent(text)}`);
+      box.querySelector('[data-mail-go="outlook"]').href = outlook.replace(/body=[^&]*/, `body=${encodeURIComponent(text)}`);
+      box.querySelector('[data-mail-go="app"]').href = `mailto:${to}?${q({ subject, body: text })}`;
+    };
+    area.oninput = refresh;
+    refresh();
+    box.querySelector('[data-mail-copy]').onclick = async () => {
+      const all = `To: ${to}\nSubject: ${subject}\n\n${area.value}`;
+      const note = box.querySelector('.mail-copied');
+      try { await navigator.clipboard.writeText(all); note.textContent = 'Copied. Paste it into a new email to ' + to + '.'; }
+      catch (e) { area.select(); note.textContent = 'Press Ctrl+C to copy, then paste it into a new email to ' + to + '.'; }
+      note.hidden = false;
+    };
+    box.hidden = false;
+    document.body.classList.add('modal-open');
+    box.querySelector('[data-mail-go="gmail"]').focus();
+  }
+  function closeMail() {
+    const box = document.getElementById('mail-modal');
+    if (box && !box.hidden) {
+      box.hidden = true;
+      document.body.classList.remove('modal-open');
+    }
+  }
+
   function closeModal(modal) {
     modal.hidden = true;
     modal.querySelector('.modal-frame').innerHTML = '';
