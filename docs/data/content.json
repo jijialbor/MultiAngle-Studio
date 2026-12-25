@@ -141,6 +141,13 @@
       "title": "Audio mixing",
       "text": "Level meters and faders for each input, with gain, background noise removal, a compressor and sound-to-picture sync.",
       "image": ""
+    },
+    {
+      "published": true,
+      "icon": "replay",
+      "title": "AI SWEEP (PRO+, coming soon)",
+      "text": "Freeze the moment and turn it in 3D from camera to camera around the player. Tap the player in Instant Replay, or turn it ON for LIVE transitions.",
+      "image": ""
     }
   ],
   "mission": {
@@ -248,7 +255,7 @@
   },
   "pricing": {
     "title": "BASIC, PRO OR PRO+. YOUR CHOICE.",
-    "subtitle": "Start with a free 30-day trial, then choose BASIC for live production, PRO to add Instant Replay, or PRO+ (coming soon) for AI broadcast effects.",
+    "subtitle": "Start with a free 30-day trial, then choose BASIC for live production, PRO to add Instant Replay, or PRO+ (coming soon) for AI SWEEP 3D replays.",
     "note": "Pay once and keep using MultiAngle Studio for life. Every payment includes the next 3 updates; to get updates after those, pay again for 3 more.",
     "no_price_text": "Contact us for pricing",
     "plans": [
@@ -282,8 +289,8 @@
         "name": "PRO+",
         "price": "₱12,499",
         "period": "one-time · 3 updates",
-        "text": "Everything in PRO, plus AI-powered 3D effects that make your production look like a big-league broadcast.",
-        "includes": "Everything in PRO\n3D rotating replay effect that sweeps around the action\n3D court and field graphics (basketball, soccer and more)\nEffects placed on the court or field itself, as if they were really there\nScores and stats that pop up on the court or field\nPTZ AI tracking stays in BASIC",
+        "text": "Everything in PRO, plus AI SWEEP: the moment freezes and turns in 3D from camera to camera around the player, like a big-league broadcast replay.",
+        "includes": "Everything in PRO\nAI SWEEP in Instant Replay: tap the player, press AI SWEEP\nAI SWEEP on LIVE: turn it ON and every AUTO turns around the player\nAI finds the same player in every camera angle\nSet up once: camera order around the court, 2, 3 or 4 seconds, TEST\nComing next: 3D court and field graphics, with scores and effects on the court itself\nPTZ AI tracking stays in BASIC",
         "cta": "JOIN THE WAITLIST"
       },
       {
@@ -318,7 +325,7 @@
       },
       {
         "q": "What is the difference between BASIC, PRO and PRO+?",
-        "a": "BASIC has everything for live production: switching, PTZ control and AI tracking, recording and outputs. PRO adds Instant Replay: the replay window, slow motion, HOME / GUEST highlights, replay helpers and the Replay Editor panel.\n\nPRO+ is coming soon. It adds AI broadcast effects on top of PRO: a 3D rotating replay effect, 3D court and field graphics, and scores and effects that appear on the court or field as if they were really there. PTZ AI tracking is not a PRO+ feature: it is already included in BASIC.\n\nYou can upgrade at any time. We send you a new code and you enter it in ABOUT > LICENCE."
+        "a": "BASIC has everything for live production: switching, PTZ control and AI tracking, recording and outputs. PRO adds Instant Replay: the replay window, slow motion, HOME / GUEST highlights, replay helpers and the Replay Editor panel.\n\nPRO+ is coming soon. It adds AI SWEEP on top of PRO: in Instant Replay you tap a player and press AI SWEEP, and the moment freezes and turns in 3D through every camera angle around that player. On LIVE, turn AI SWEEP ON and every AUTO transition turns around the player instead of fading. The more cameras you place around the court or field, the bigger the sweep. 3D court and field graphics come next. PTZ AI tracking is not a PRO+ feature: it is already included in BASIC.\n\nYou can upgrade at any time. We send you a new code and you enter it in ABOUT > LICENCE."
       },
       {
         "q": "What does \"one-time, 3 updates\" mean?",
