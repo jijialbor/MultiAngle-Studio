@@ -380,7 +380,7 @@
         : `<a class="btn ${x.featured ? 'btn-primary' : 'btn-ghost'}" href="#contact">${esc(x.cta || 'GET A QUOTE')}</a>`);
       const cards = plans.map((x) => `
         <article class="plan reveal${x.featured ? ' featured' : ''}">
-          ${x.featured ? '<em class="badge">Most popular</em>' : ''}
+          ${filled(x.badge) ? `<em class="badge">${esc(x.badge)}</em>` : x.featured ? '<em class="badge">Most popular</em>' : ''}
           <p class="plan-for">${esc(x.for)}</p>
           <h2 class="h3">${esc(x.name)}</h2>
           ${filled(x.price) ? `<p class="plan-price">${esc(x.price)}${filled(x.period) ? `<small>${esc(x.period)}</small>` : ''}</p>`

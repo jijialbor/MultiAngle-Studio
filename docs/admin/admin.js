@@ -155,11 +155,12 @@
         { title: 'Licence plans', note: 'Only published plans are shown. Leave Price empty to show "Contact us for pricing".', fields: [
           F('pricing.plans', 'Plans', 'list', { titleKey: 'name', toggleKey: 'published',
             item: [F('published', 'Published', 'bool'), F('featured', 'Highlight as "Most popular"', 'bool'),
+              F('badge', 'Badge (optional, e.g. Coming soon)'),
               F('for', 'For (small line, e.g. Churches & ministries)'), F('name', 'Plan name'),
               F('price', 'Price (e.g. ₱15,000 or $299)'), F('period', 'Period (e.g. / year, one-time)'),
               F('text', 'Short description', 'textarea'), F('includes', 'What is included', 'textarea', { hint: 'One per line.' }),
               F('cta', 'Button text')],
-            add: 'Add plan', blank: { published: true, featured: false, for: '', name: '', price: '', period: '', text: '', includes: '', cta: 'GET A QUOTE' } }),
+            add: 'Add plan', blank: { published: true, featured: false, badge: '', for: '', name: '', price: '', period: '', text: '', includes: '', cta: 'GET A QUOTE' } }),
         ] },
         { title: 'Questions (FAQ)', fields: [
           F('pricing.faq', 'Questions', 'list', { titleKey: 'q', item: [F('q', 'Question'), F('a', 'Answer', 'textarea')], add: 'Add question', blank: { q: '', a: '' } }),

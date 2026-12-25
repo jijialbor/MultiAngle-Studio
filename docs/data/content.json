@@ -240,8 +240,8 @@
     "developer_text": "MultiAngle Studio is part of the JPHON Production Suite, together with FLOW Presenter. It is developed independently and keeps improving through feedback from the people who use it.\n\nIf you find a bug, have a suggestion or need a feature for your setup, please get in touch."
   },
   "pricing": {
-    "title": "BASIC OR PRO. YOUR CHOICE.",
-    "subtitle": "Start with a free 30-day trial with every feature, then choose BASIC for live production or PRO to add Instant Replay.",
+    "title": "BASIC, PRO OR PRO+. YOUR CHOICE.",
+    "subtitle": "Start with a free 30-day trial, then choose BASIC for live production, PRO to add Instant Replay, or PRO+ (coming soon) for AI broadcast effects.",
     "note": "",
     "no_price_text": "Contact us for pricing",
     "plans": [
@@ -270,6 +270,18 @@
       {
         "published": true,
         "featured": false,
+        "badge": "Coming soon",
+        "for": "AI broadcast effects",
+        "name": "PRO+",
+        "price": "",
+        "period": "",
+        "text": "Everything in PRO, plus AI-powered 3D effects that make your production look like a big-league broadcast.",
+        "includes": "Everything in PRO\n3D rotating replay effect that sweeps around the action\n3D court and field graphics (basketball, soccer and more)\nEffects placed on the court or field itself, as if they were really there\nScores and stats that pop up on the court or field\nPTZ AI tracking stays in BASIC",
+        "cta": "JOIN THE WAITLIST"
+      },
+      {
+        "published": true,
+        "featured": false,
         "for": "Custom setups",
         "name": "Setup & Training",
         "price": "",
@@ -279,15 +291,15 @@
         "cta": "ASK US"
       }
     ],
-    "every_licence": "A free 30-day trial with every feature, including Instant Replay\nBug fixes and updates during the licence period\nUpgrade from BASIC to PRO at any time with a new code\nHelp getting started with your cameras and switcher",
+    "every_licence": "A free 30-day trial with every feature, including Instant Replay\nBug fixes and updates during the licence period\nUpgrade from BASIC to PRO, or to PRO+ when it launches, at any time with a new code\nHelp getting started with your cameras and switcher",
     "faq": [
       {
         "q": "Can I try it before I buy?",
         "a": "Yes. Every new customer starts with a free 30-day trial with every feature, including Instant Replay. Contact us and we will send you a trial activation code by email."
       },
       {
-        "q": "What is the difference between BASIC and PRO?",
-        "a": "BASIC has everything for live production: switching, PTZ control and AI tracking, recording and outputs. PRO adds Instant Replay: the replay window, slow motion, HOME / GUEST highlights, replay helpers and the Replay Editor panel.\n\nYou can upgrade from BASIC to PRO at any time. We send you a new code and you enter it in ABOUT > LICENCE."
+        "q": "What is the difference between BASIC, PRO and PRO+?",
+        "a": "BASIC has everything for live production: switching, PTZ control and AI tracking, recording and outputs. PRO adds Instant Replay: the replay window, slow motion, HOME / GUEST highlights, replay helpers and the Replay Editor panel.\n\nPRO+ is coming soon. It adds AI broadcast effects on top of PRO: a 3D rotating replay effect, 3D court and field graphics, and scores and effects that appear on the court or field as if they were really there. PTZ AI tracking is not a PRO+ feature: it is already included in BASIC.\n\nYou can upgrade at any time. We send you a new code and you enter it in ABOUT > LICENCE."
       },
       {
         "q": "How does activation work?",
