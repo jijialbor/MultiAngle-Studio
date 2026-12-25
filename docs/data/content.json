@@ -221,6 +221,13 @@
     "install_steps": "Run the installer you received.\nFollow the steps in the installer.\nOpen MultiAngle Studio. It shows your PC ID.\nEmail us your email address and PC ID. We reply with your activation code.\nEnter your email and the code, then press ACTIVATE.",
     "releases": [
       {
+        "version": "1.2.4",
+        "date": "2026-12-25",
+        "size": "149 MB",
+        "url": "",
+        "notes": "Live streaming to YouTube, Facebook, TikTok, Twitch or a custom server, to several accounts at once, at the same quality as your PROGRAM output.\nA LIVE STREAM panel on the LIVE page: switch each platform on or off, even while live, with GO LIVE / END STREAM and a timer.\nSound follows PROGRAM: a video with its own sound uses that sound, otherwise your audio input is used.\nLISTEN: hear PROGRAM's sound on the PC's speakers or headphones.\nThe stream and the PROGRAM recording carry the sound; camera recordings are picture only."
+      },
+      {
         "version": "1.2.3",
         "date": "2026-12-23",
         "size": "147 MB",
