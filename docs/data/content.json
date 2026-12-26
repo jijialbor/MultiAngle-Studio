@@ -224,6 +224,7 @@
     "macos_steps": "",
     "request_cta": "REQUEST A 30-DAY TRIAL",
     "request_note": "Send us your email address. We will send you the installer, and once it is installed, an activation code for your PC.",
+    "download_note": "DOWNLOAD EXE gets the installer now. Install it, open MultiAngle Studio and send us your email address and the PC ID it shows: we reply with your activation code (free 30-day trial).",
     "requirements": "Windows 10 or Windows 11, 64-bit\n6-core or better Intel Core i5 / Ryzen 5 processor (8 cores or more recommended for 6 cameras with replay)\n16 GB RAM (32 GB or more recommended for replay)\nNVIDIA GeForce graphics card (RTX recommended) for smooth decoding of many cameras\nFast SSD with plenty of free space for recordings (NVMe recommended)\nGigabit wired network for PTZ cameras, NDI and replay helpers\nCapture card(s), NDI cameras or webcams for your video inputs",
     "install_steps": "Run the installer you received.\nFollow the steps in the installer.\nOpen MultiAngle Studio. It shows your PC ID.\nEmail us your email address and PC ID. We reply with your activation code.\nEnter your email and the code, then press ACTIVATE.",
     "releases": [
@@ -231,7 +232,7 @@
         "version": "1.2.4",
         "date": "2026-12-25",
         "size": "149 MB",
-        "url": "",
+        "url": "https://github.com/jijialbor/MultiAngle-Studio/releases/download/v1.2.4/MultiAngleStudio_Setup_1.2.4.exe",
         "notes": "Live streaming to YouTube, Facebook, TikTok, Twitch or a custom server, to several accounts at once, at the same quality as your PROGRAM output.\nA LIVE STREAM panel on the LIVE page: switch each platform on or off, even while live, with GO LIVE / END STREAM and a timer.\nSound follows PROGRAM: a video with its own sound uses that sound, otherwise your audio input is used.\nLISTEN: hear PROGRAM's sound on the PC's speakers or headphones.\nThe stream and the PROGRAM recording carry the sound; camera recordings are picture only."
       },
       {

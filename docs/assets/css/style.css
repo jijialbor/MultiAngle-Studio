@@ -363,3 +363,4 @@ button { font: inherit; }
 .contact-card { text-align: center; }
 .contact-card .h2 { margin-bottom: 1rem; }
 .contact-card .btn-row { justify-content: center; }
+.download-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }

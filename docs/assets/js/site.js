@@ -289,9 +289,11 @@
             ${filled(latest.date) ? `<div><dt>Release date</dt><dd>${esc(fmtDate(latest.date))}</dd></div>` : ''}
             ${filled(latest.size) ? `<div><dt>File size</dt><dd>${esc(latest.size)}</dd></div>` : ''}
           </dl>
-          ${link ? `<a class="btn btn-primary btn-lg" href="${esc(link)}" rel="noopener" download>${icon('download', 'icon icon-sm')}DOWNLOAD v${esc(latest.version)}</a>`
-                 : `<a class="btn btn-primary btn-lg" href="pricing.html#contact">${icon('key', 'icon icon-sm')}${esc(d.request_cta || 'REQUEST A LICENCE')}</a>
-                   ${filled(d.request_note) ? `<p class="small muted mt">${esc(d.request_note)}</p>` : ''}`}
+          <div class="download-actions">
+            <a class="btn btn-primary btn-lg" href="pricing.html#contact">${icon('key', 'icon icon-sm')}${esc(d.request_cta || 'REQUEST A LICENCE')}</a>
+            ${link ? `<a class="btn btn-ghost btn-lg" href="${esc(link)}" rel="noopener" download>${icon('download', 'icon icon-sm')}DOWNLOAD EXE</a>` : ''}
+          </div>
+          ${filled(link ? d.download_note : d.request_note) ? `<p class="small muted mt">${esc(link ? d.download_note : d.request_note)}</p>` : ''}
           ${filled(d.platform_note) ? `<p class="platform-note small muted">${icon('windows', 'icon icon-sm')}${esc(d.platform_note)}</p>` : ''}
           ${lines(latest.notes).length ? `<h3 class="h4 mt">What's new</h3>
             <ul class="check-list">${lines(latest.notes).map((n) => `<li>${icon('check', 'icon icon-sm')}${esc(n)}</li>`).join('')}</ul>` : ''}`;
