@@ -229,6 +229,13 @@
     "install_steps": "Run the installer you received.\nFollow the steps in the installer.\nOpen MultiAngle Studio. It shows your PC ID.\nEmail us your email address and PC ID. We reply with your activation code.\nEnter your email and the code, then press ACTIVATE.",
     "releases": [
       {
+        "version": "1.2.5",
+        "date": "2026-12-30",
+        "size": "141 MB",
+        "url": "https://github.com/jijialbor/MultiAngle-Studio/releases/download/v1.2.5/MultiAngleStudio_Setup_1.2.5.exe",
+        "notes": "Updates are now required: when a new version is available, MultiAngle Studio asks you to install it, never while recording or streaming. Without internet it works normally.\nThe Device ID is shown the same way as in JPHON Software Manager."
+      },
+      {
         "version": "1.2.4",
         "date": "2026-12-25",
         "size": "149 MB",
